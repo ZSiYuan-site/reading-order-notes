@@ -159,3 +159,5 @@
 - [ColorPageHub: which page to open first (11-29 no. 8)](cph-d1129/)
 
 - [State Law Watch: which page to open first (11-29 no. 8)](lw-d1129/)
+
+- [Countdown Hub: a short checklist (11-29 no. 8)](cd-d1129/)
