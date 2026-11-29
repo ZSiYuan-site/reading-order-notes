@@ -161,3 +161,5 @@
 - [State Law Watch: which page to open first (11-29 no. 8)](lw-d1129/)
 
 - [Countdown Hub: a short checklist (11-29 no. 8)](cd-d1129/)
+
+- [Printable Worksheets: a short checklist (11-29 no. 8)](ws-d1129/)
