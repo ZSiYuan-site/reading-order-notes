@@ -149,3 +149,5 @@
 - [Pips Answers: questions people ask (11-29 no. 8)](pz-d1129/)
 
 - [Settlement Lookup: questions people ask (11-29 no. 8)](st-d1129/)
+
+- [Books in Order: how to find what you need (11-29 no. 8)](bk-d1129/)
