@@ -147,3 +147,5 @@
 - [Best Free Puzzle Games for a Five Minute Break](best-puzzle-games-for-short-breaks/)
 
 - [Pips Answers: questions people ask (11-29 no. 8)](pz-d1129/)
+
+- [Settlement Lookup: questions people ask (11-29 no. 8)](st-d1129/)
