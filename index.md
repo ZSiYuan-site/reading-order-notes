@@ -155,3 +155,5 @@
 - [Trivia Nook: which page to open first (11-29 no. 8)](tv-d1129/)
 
 - [Recall Radar: a quick way to use it (11-29 no. 8)](rc-d1129/)
+
+- [ColorPageHub: which page to open first (11-29 no. 8)](cph-d1129/)
