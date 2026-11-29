@@ -153,3 +153,5 @@
 - [Books in Order: how to find what you need (11-29 no. 8)](bk-d1129/)
 
 - [Trivia Nook: which page to open first (11-29 no. 8)](tv-d1129/)
+
+- [Recall Radar: a quick way to use it (11-29 no. 8)](rc-d1129/)
