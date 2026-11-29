@@ -145,3 +145,5 @@
 - [Dash Breeze: a short checklist (11-28 no. 8)](dsh-d1128/)
 
 - [Best Free Puzzle Games for a Five Minute Break](best-puzzle-games-for-short-breaks/)
+
+- [Pips Answers: questions people ask (11-29 no. 8)](pz-d1129/)
