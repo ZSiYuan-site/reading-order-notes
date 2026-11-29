@@ -151,3 +151,5 @@
 - [Settlement Lookup: questions people ask (11-29 no. 8)](st-d1129/)
 
 - [Books in Order: how to find what you need (11-29 no. 8)](bk-d1129/)
+
+- [Trivia Nook: which page to open first (11-29 no. 8)](tv-d1129/)
