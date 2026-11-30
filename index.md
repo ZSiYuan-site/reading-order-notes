@@ -181,3 +181,5 @@
 - [State Law Watch: a quick way to use it (11-30 no. 8)](lw-d1130/)
 
 - [Countdown Hub: questions people ask (11-30 no. 8)](cd-d1130/)
+
+- [Printable Worksheets: questions people ask (11-30 no. 8)](ws-d1130/)
