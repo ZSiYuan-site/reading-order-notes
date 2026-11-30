@@ -173,3 +173,5 @@
 - [Books in Order: which page to open first (11-30 no. 8)](bk-d1130/)
 
 - [Trivia Nook: a quick way to use it (11-30 no. 8)](tv-d1130/)
+
+- [Recall Radar: a short checklist (11-30 no. 8)](rc-d1130/)
