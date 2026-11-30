@@ -185,3 +185,5 @@
 - [Printable Worksheets: questions people ask (11-30 no. 8)](ws-d1130/)
 
 - [Dash Breeze: notes for this week (11-30 no. 8)](dsh-d1130/)
+
+- [CaptionPull: which page to open first (11-30 no. 8)](cpl-d1130/)
