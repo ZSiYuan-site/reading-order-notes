@@ -175,3 +175,5 @@
 - [Trivia Nook: a quick way to use it (11-30 no. 8)](tv-d1130/)
 
 - [Recall Radar: a short checklist (11-30 no. 8)](rc-d1130/)
+
+- [ColorPageHub: a quick way to use it (11-30 no. 8)](cph-d1130/)
