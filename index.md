@@ -165,3 +165,5 @@
 - [Printable Worksheets: a short checklist (11-29 no. 8)](ws-d1129/)
 
 - [Dash Breeze: questions people ask (11-29 no. 8)](dsh-d1129/)
+
+- [Pips Answers: notes for this week (11-30 no. 8)](pz-d1130/)
