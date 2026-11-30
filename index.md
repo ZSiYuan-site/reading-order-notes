@@ -179,3 +179,5 @@
 - [ColorPageHub: a quick way to use it (11-30 no. 8)](cph-d1130/)
 
 - [State Law Watch: a quick way to use it (11-30 no. 8)](lw-d1130/)
+
+- [Countdown Hub: questions people ask (11-30 no. 8)](cd-d1130/)
