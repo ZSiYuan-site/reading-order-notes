@@ -171,3 +171,5 @@
 - [Settlement Lookup: notes for this week (11-30 no. 8)](st-d1130/)
 
 - [Books in Order: which page to open first (11-30 no. 8)](bk-d1130/)
+
+- [Trivia Nook: a quick way to use it (11-30 no. 8)](tv-d1130/)
