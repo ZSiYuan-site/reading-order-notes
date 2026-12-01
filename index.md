@@ -209,3 +209,5 @@
 - [Countdown Hub: notes for this week (12-01 no. 8)](cd-d1201/)
 
 - [Printable Worksheets: notes for this week (12-01 no. 8)](ws-d1201/)
+
+- [Dash Breeze: how to find what you need (12-01 no. 8)](dsh-d1201/)
