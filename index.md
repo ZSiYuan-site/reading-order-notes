@@ -217,3 +217,5 @@
 - [Do Not Stop Wiki: how to find what you need (12-01 no. 8)](dns-d1201/)
 
 - [Tiny Fishing: which page to open first (12-01 no. 8)](tfg-d1201/)
+
+- [CaptionPull: a quick way to use it (12-01 no. 8)](cpl-d1201/)
