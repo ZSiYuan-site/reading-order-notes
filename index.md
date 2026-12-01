@@ -211,3 +211,5 @@
 - [Printable Worksheets: notes for this week (12-01 no. 8)](ws-d1201/)
 
 - [Dash Breeze: how to find what you need (12-01 no. 8)](dsh-d1201/)
+
+- [New Game Scout: notes for this week (12-01 no. 8)](ngsc-d1201/)
