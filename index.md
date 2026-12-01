@@ -207,3 +207,5 @@
 - [State Law Watch: a short checklist (12-01 no. 8)](lw-d1201/)
 
 - [Countdown Hub: notes for this week (12-01 no. 8)](cd-d1201/)
+
+- [Printable Worksheets: notes for this week (12-01 no. 8)](ws-d1201/)
