@@ -221,3 +221,5 @@
 - [CaptionPull: a quick way to use it (12-01 no. 8)](cpl-d1201/)
 
 - [Daily Reward Links: notes for this week (12-01 no. 8)](rwd-d1201/)
+
+- [Shibuya Wiki: a short checklist (12-01 no. 8)](shibu-d1201/)
