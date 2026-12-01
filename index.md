@@ -213,3 +213,5 @@
 - [Dash Breeze: how to find what you need (12-01 no. 8)](dsh-d1201/)
 
 - [New Game Scout: notes for this week (12-01 no. 8)](ngsc-d1201/)
+
+- [Do Not Stop Wiki: how to find what you need (12-01 no. 8)](dns-d1201/)
