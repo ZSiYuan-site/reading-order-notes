@@ -201,3 +201,5 @@
 - [Trivia Nook: a short checklist (12-01 no. 8)](tv-d1201/)
 
 - [Recall Radar: questions people ask (12-01 no. 8)](rc-d1201/)
+
+- [ColorPageHub: a short checklist (12-01 no. 8)](cph-d1201/)
