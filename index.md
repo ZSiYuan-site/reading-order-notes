@@ -197,3 +197,5 @@
 - [Settlement Lookup: how to find what you need (12-01 no. 8)](st-d1201/)
 
 - [Books in Order: a quick way to use it (12-01 no. 8)](bk-d1201/)
+
+- [Trivia Nook: a short checklist (12-01 no. 8)](tv-d1201/)
