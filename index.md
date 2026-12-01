@@ -199,3 +199,5 @@
 - [Books in Order: a quick way to use it (12-01 no. 8)](bk-d1201/)
 
 - [Trivia Nook: a short checklist (12-01 no. 8)](tv-d1201/)
+
+- [Recall Radar: questions people ask (12-01 no. 8)](rc-d1201/)
