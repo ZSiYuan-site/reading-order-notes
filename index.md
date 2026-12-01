@@ -191,3 +191,5 @@
 - [What The Hermit Means in a Yes or No Tarot Reading](the-hermit-in-a-yes-or-no-reading/)
 
 - [Daily Reward Links: questions people ask (11-30 no. 8)](rwd-d1130/)
+
+- [Pips Answers: how to find what you need (12-01 no. 8)](pz-d1201/)
