@@ -257,3 +257,5 @@
 - [CaptionPull: which page to open first (12-02 no. 6)](cpl-d1202/)
 
 - [A simple way to review for the Part 107 exam each week](p107-d1202/)
+
+- [Daily Reward Links: notes for this week (12-02 no. 7)](rwd-d1202/)
