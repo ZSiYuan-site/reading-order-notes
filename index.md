@@ -227,3 +227,5 @@
 - [Free Tarot Yes or No: how to find what you need (12-01 no. 8)](tyn-d1201/)
 
 - [Part 107 regulations worth memorizing](p107-d1201/)
+
+- [Pips Answers: which page to open first (12-02 no. 8)](pz-d1202/)
