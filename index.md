@@ -231,3 +231,5 @@
 - [Pips Answers: which page to open first (12-02 no. 8)](pz-d1202/)
 
 - [Settlement Lookup: which page to open first (12-02 no. 8)](st-d1202/)
+
+- [Books in Order: a short checklist (12-02 no. 8)](bk-d1202/)
