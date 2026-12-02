@@ -237,3 +237,5 @@
 - [Trivia Nook: questions people ask (12-02 no. 8)](tv-d1202/)
 
 - [Recall Radar: notes for this week (12-02 no. 8)](rc-d1202/)
+
+- [ColorPageHub: questions people ask (12-02 no. 8)](cph-d1202/)
