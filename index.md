@@ -243,3 +243,5 @@
 - [State Law Watch: questions people ask (12-02 no. 8)](lw-d1202/)
 
 - [Countdown Hub: how to find what you need (12-02 no. 8)](cd-d1202/)
+
+- [Printable Worksheets: how to find what you need (12-02 no. 8)](ws-d1202/)
