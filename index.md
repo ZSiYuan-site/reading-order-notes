@@ -235,3 +235,5 @@
 - [Books in Order: a short checklist (12-02 no. 8)](bk-d1202/)
 
 - [Trivia Nook: questions people ask (12-02 no. 8)](tv-d1202/)
+
+- [Recall Radar: notes for this week (12-02 no. 8)](rc-d1202/)
