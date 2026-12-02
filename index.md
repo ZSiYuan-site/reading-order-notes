@@ -261,3 +261,5 @@
 - [Daily Reward Links: notes for this week (12-02 no. 7)](rwd-d1202/)
 
 - [Shibuya Wiki: how to find what you need (12-02 no. 4)](shibu-d1202/)
+
+- [Free Tarot Yes or No: notes for this week (12-02 no. 6)](tyn-d1202/)
