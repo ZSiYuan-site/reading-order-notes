@@ -251,3 +251,5 @@
 - [New Game Scout: notes for this week (12-02 no. 7)](ngsc-d1202/)
 
 - [Do Not Stop Wiki: a short checklist (12-02 no. 4)](dns-d1202/)
+
+- [Tiny Fishing: which page to open first (12-02 no. 7)](tfg-d1202/)
