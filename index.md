@@ -229,3 +229,5 @@
 - [Part 107 regulations worth memorizing](p107-d1201/)
 
 - [Pips Answers: which page to open first (12-02 no. 8)](pz-d1202/)
+
+- [Settlement Lookup: which page to open first (12-02 no. 8)](st-d1202/)
