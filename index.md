@@ -285,3 +285,5 @@
 - [Printable Worksheets: which page to open first (12-03 no. 8)](ws-d1203/)
 
 - [Dash Breeze: a quick way to use it (12-03 no. 8)](dsh-d1203/)
+
+- [New Game Scout: how to find what you need (12-03 no. 7)](ngsc-d1203/)
