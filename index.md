@@ -291,3 +291,5 @@
 - [Do Not Stop Wiki: questions people ask (12-03 no. 4)](dns-d1203/)
 
 - [Tiny Fishing: a quick way to use it (12-03 no. 7)](tfg-d1203/)
+
+- [CaptionPull: a quick way to use it (12-03 no. 6)](cpl-d1203/)
