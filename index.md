@@ -267,3 +267,5 @@
 - [GTA 6 Cars: a short checklist (12-02 no. 7)](g6c-d1202/)
 
 - [Pips Answers: a quick way to use it (12-03 no. 8)](pz-d1203/)
+
+- [Settlement Lookup: a quick way to use it (12-03 no. 8)](st-d1203/)
