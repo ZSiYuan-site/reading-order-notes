@@ -295,3 +295,5 @@
 - [CaptionPull: a quick way to use it (12-03 no. 6)](cpl-d1203/)
 
 - [Daily Reward Links: how to find what you need (12-03 no. 7)](rwd-d1203/)
+
+- [Shibuya Wiki: which page to open first (12-03 no. 4)](shibu-d1203/)
