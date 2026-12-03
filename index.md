@@ -277,3 +277,5 @@
 - [Recall Radar: how to find what you need (12-03 no. 8)](rc-d1203/)
 
 - [ColorPageHub: notes for this week (12-03 no. 8)](cph-d1203/)
+
+- [State Law Watch: notes for this week (12-03 no. 8)](lw-d1203/)
