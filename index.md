@@ -293,3 +293,5 @@
 - [Tiny Fishing: a quick way to use it (12-03 no. 7)](tfg-d1203/)
 
 - [CaptionPull: a quick way to use it (12-03 no. 6)](cpl-d1203/)
+
+- [Daily Reward Links: how to find what you need (12-03 no. 7)](rwd-d1203/)
