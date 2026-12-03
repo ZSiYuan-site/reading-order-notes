@@ -279,3 +279,5 @@
 - [ColorPageHub: notes for this week (12-03 no. 8)](cph-d1203/)
 
 - [State Law Watch: notes for this week (12-03 no. 8)](lw-d1203/)
+
+- [Countdown Hub: which page to open first (12-03 no. 8)](cd-d1203/)
