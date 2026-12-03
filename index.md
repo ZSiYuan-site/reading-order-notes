@@ -281,3 +281,5 @@
 - [State Law Watch: notes for this week (12-03 no. 8)](lw-d1203/)
 
 - [Countdown Hub: which page to open first (12-03 no. 8)](cd-d1203/)
+
+- [Printable Worksheets: which page to open first (12-03 no. 8)](ws-d1203/)
