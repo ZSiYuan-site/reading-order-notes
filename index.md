@@ -265,3 +265,5 @@
 - [Free Tarot Yes or No: notes for this week (12-02 no. 6)](tyn-d1202/)
 
 - [GTA 6 Cars: a short checklist (12-02 no. 7)](g6c-d1202/)
+
+- [Pips Answers: a quick way to use it (12-03 no. 8)](pz-d1203/)
