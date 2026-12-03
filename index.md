@@ -271,3 +271,5 @@
 - [Settlement Lookup: a quick way to use it (12-03 no. 8)](st-d1203/)
 
 - [Books in Order: questions people ask (12-03 no. 8)](bk-d1203/)
+
+- [Trivia Nook: notes for this week (12-03 no. 8)](tv-d1203/)
