@@ -273,3 +273,5 @@
 - [Books in Order: questions people ask (12-03 no. 8)](bk-d1203/)
 
 - [Trivia Nook: notes for this week (12-03 no. 8)](tv-d1203/)
+
+- [Recall Radar: how to find what you need (12-03 no. 8)](rc-d1203/)
