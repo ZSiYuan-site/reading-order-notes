@@ -307,3 +307,5 @@
 - [Books in Order: notes for this week (12-04 no. 8)](bk-d1204/)
 
 - [Trivia Nook: how to find what you need (12-04 no. 8)](tv-d1204/)
+
+- [Countdown Hub: a quick way to use it (12-04 no. 8)](cd-d1204/)
