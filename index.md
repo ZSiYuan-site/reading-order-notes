@@ -305,3 +305,5 @@
 - [Density altitude and aircraft performance for drone pilots](p107-d1203/)
 
 - [Books in Order: notes for this week (12-04 no. 8)](bk-d1204/)
+
+- [Trivia Nook: how to find what you need (12-04 no. 8)](tv-d1204/)
