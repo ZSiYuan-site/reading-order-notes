@@ -321,3 +321,5 @@
 - [Tiny Fishing: a short checklist (12-04 no. 7)](tfg-d1204/)
 
 - [CaptionPull: a short checklist (12-04 no. 6)](cpl-d1204/)
+
+- [Lithium battery care for drone pilots, and why the exam asks about it](p107-d1204/)
