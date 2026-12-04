@@ -303,3 +303,5 @@
 - [Free Tarot Yes or No: how to find what you need (12-03 no. 6)](tyn-d1203/)
 
 - [Density altitude and aircraft performance for drone pilots](p107-d1203/)
+
+- [Books in Order: notes for this week (12-04 no. 8)](bk-d1204/)
