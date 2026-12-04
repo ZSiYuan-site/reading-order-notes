@@ -325,3 +325,5 @@
 - [Lithium battery care for drone pilots, and why the exam asks about it](p107-d1204/)
 
 - [Daily Reward Links: which page to open first (12-04 no. 7)](rwd-d1204/)
+
+- [Shibuya Wiki: a quick way to use it (12-04 no. 4)](shibu-d1204/)
