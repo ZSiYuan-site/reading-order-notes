@@ -327,3 +327,5 @@
 - [Daily Reward Links: which page to open first (12-04 no. 7)](rwd-d1204/)
 
 - [Shibuya Wiki: a quick way to use it (12-04 no. 4)](shibu-d1204/)
+
+- [GTA 6 Cars: questions people ask (12-04 no. 6)](g6c-d1204/)
