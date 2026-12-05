@@ -331,3 +331,5 @@
 - [GTA 6 Cars: questions people ask (12-04 no. 6)](g6c-d1204/)
 
 - [Free Tarot Yes or No: which page to open first (12-04 no. 6)](tyn-d1204/)
+
+- [New Game Scout: a quick way to use it (12-05 no. 7)](ngsc-d1205/)
