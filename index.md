@@ -339,3 +339,5 @@
 - [Tiny Fishing: questions people ask (12-05 no. 7)](tfg-d1205/)
 
 - [CaptionPull: questions people ask (12-05 no. 6)](cpl-d1205/)
+
+- [Using the FAA supplement during the test: a practice routine](p107-d1205/)
