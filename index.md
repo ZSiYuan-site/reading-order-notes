@@ -335,3 +335,5 @@
 - [New Game Scout: a quick way to use it (12-05 no. 7)](ngsc-d1205/)
 
 - [Do Not Stop Wiki: how to find what you need (12-05 no. 4)](dns-d1205/)
+
+- [Tiny Fishing: questions people ask (12-05 no. 7)](tfg-d1205/)
