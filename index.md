@@ -343,3 +343,5 @@
 - [Using the FAA supplement during the test: a practice routine](p107-d1205/)
 
 - [Daily Reward Links: a quick way to use it (12-05 no. 7)](rwd-d1205/)
+
+- [Shibuya Wiki: a short checklist (12-05 no. 4)](shibu-d1205/)
