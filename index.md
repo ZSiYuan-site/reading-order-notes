@@ -333,3 +333,5 @@
 - [Free Tarot Yes or No: which page to open first (12-04 no. 6)](tyn-d1204/)
 
 - [New Game Scout: a quick way to use it (12-05 no. 7)](ngsc-d1205/)
+
+- [Do Not Stop Wiki: how to find what you need (12-05 no. 4)](dns-d1205/)
