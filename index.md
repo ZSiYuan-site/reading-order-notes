@@ -361,3 +361,5 @@
 - [Drone batteries in cold weather: what the exam and the field both teach](p107-d1206/)
 
 - [Daily Reward Links: a short checklist (12-06 no. 7)](rwd-d1206/)
+
+- [Shibuya Wiki: questions people ask (12-06 no. 4)](shibu-d1206/)
