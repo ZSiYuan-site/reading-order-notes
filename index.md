@@ -357,3 +357,5 @@
 - [Tiny Fishing: notes for this week (12-06 no. 7)](tfg-d1206/)
 
 - [CaptionPull: notes for this week (12-06 no. 6)](cpl-d1206/)
+
+- [Drone batteries in cold weather: what the exam and the field both teach](p107-d1206/)
