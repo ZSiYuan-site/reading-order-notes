@@ -363,3 +363,5 @@
 - [Daily Reward Links: a short checklist (12-06 no. 7)](rwd-d1206/)
 
 - [Shibuya Wiki: questions people ask (12-06 no. 4)](shibu-d1206/)
+
+- [GTA 6 Cars: how to find what you need (12-06 no. 6)](g6c-d1206/)
