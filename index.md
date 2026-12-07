@@ -373,3 +373,5 @@
 - [CaptionPull: how to find what you need (12-07 no. 6)](cpl-d1207/)
 
 - [Free Tarot Yes or No: questions people ask (12-07 no. 6)](tyn-d1207/)
+
+- [GTA 6 Cars: which page to open first (12-07 no. 6)](g6c-d1207/)
