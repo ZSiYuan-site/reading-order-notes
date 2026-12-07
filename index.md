@@ -383,3 +383,5 @@
 - [Do Not Stop Wiki: a quick way to use it (12-07 no. 4)](dns-d1207/)
 
 - [Shibuya Wiki: notes for this week (12-07 no. 4)](shibu-d1207/)
+
+- [Daily Reward Links: questions people ask (12-07 no. 7)](rwd-d1207/)
