@@ -375,3 +375,5 @@
 - [Free Tarot Yes or No: questions people ask (12-07 no. 6)](tyn-d1207/)
 
 - [GTA 6 Cars: which page to open first (12-07 no. 6)](g6c-d1207/)
+
+- [Reporting a drone accident within 10 days: what counts and what the exam wants](p107-d1207/)
