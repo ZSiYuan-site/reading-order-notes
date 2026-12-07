@@ -381,3 +381,5 @@
 - [Tiny Fishing: how to find what you need (12-07 no. 7)](tfg-d1207/)
 
 - [Do Not Stop Wiki: a quick way to use it (12-07 no. 4)](dns-d1207/)
+
+- [Shibuya Wiki: notes for this week (12-07 no. 4)](shibu-d1207/)
