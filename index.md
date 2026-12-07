@@ -369,3 +369,5 @@
 - [Free Tarot Yes or No: a short checklist (12-06 no. 6)](tyn-d1206/)
 
 - [New Game Scout: questions people ask (12-07 no. 7)](ngsc-d1207/)
+
+- [CaptionPull: how to find what you need (12-07 no. 6)](cpl-d1207/)
