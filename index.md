@@ -391,3 +391,5 @@
 - [Do Not Stop Wiki: a short checklist (12-08 no. 4)](dns-d1208/)
 
 - [Tiny Fishing: which page to open first (12-08 no. 7)](tfg-d1208/)
+
+- [CaptionPull: which page to open first (12-08 no. 6)](cpl-d1208/)
