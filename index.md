@@ -387,3 +387,5 @@
 - [Daily Reward Links: questions people ask (12-07 no. 7)](rwd-d1207/)
 
 - [New Game Scout: notes for this week (12-08 no. 7)](ngsc-d1208/)
+
+- [Do Not Stop Wiki: a short checklist (12-08 no. 4)](dns-d1208/)
