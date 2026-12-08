@@ -395,3 +395,5 @@
 - [CaptionPull: which page to open first (12-08 no. 6)](cpl-d1208/)
 
 - [Daily Reward Links: notes for this week (12-08 no. 7)](rwd-d1208/)
+
+- [Shibuya Wiki: how to find what you need (12-08 no. 4)](shibu-d1208/)
