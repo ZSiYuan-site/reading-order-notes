@@ -399,3 +399,5 @@
 - [Shibuya Wiki: how to find what you need (12-08 no. 4)](shibu-d1208/)
 
 - [GTA 6 Cars: a quick way to use it (12-08 no. 6)](g6c-d1208/)
+
+- [Free Tarot Yes or No: notes for this week (12-08 no. 6)](tyn-d1208/)
