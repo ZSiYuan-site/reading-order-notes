@@ -417,3 +417,5 @@
 - [Daily Reward Links: how to find what you need (12-09 no. 7)](rwd-d1209/)
 
 - [Shibuya Wiki: which page to open first (12-09 no. 4)](shibu-d1209/)
+
+- [GTA 6 Cars: a short checklist (12-09 no. 6)](g6c-d1209/)
