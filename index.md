@@ -415,3 +415,5 @@
 - [Operations over people: the categories and when a parachute is needed](p107-d1209/)
 
 - [Daily Reward Links: how to find what you need (12-09 no. 7)](rwd-d1209/)
+
+- [Shibuya Wiki: which page to open first (12-09 no. 4)](shibu-d1209/)
