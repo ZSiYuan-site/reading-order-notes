@@ -419,3 +419,5 @@
 - [Shibuya Wiki: which page to open first (12-09 no. 4)](shibu-d1209/)
 
 - [GTA 6 Cars: a short checklist (12-09 no. 6)](g6c-d1209/)
+
+- [Free Tarot Yes or No: how to find what you need (12-09 no. 6)](tyn-d1209/)
