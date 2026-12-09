@@ -411,3 +411,5 @@
 - [Tiny Fishing: a quick way to use it (12-09 no. 7)](tfg-d1209/)
 
 - [CaptionPull: a quick way to use it (12-09 no. 6)](cpl-d1209/)
+
+- [Operations over people: the categories and when a parachute is needed](p107-d1209/)
