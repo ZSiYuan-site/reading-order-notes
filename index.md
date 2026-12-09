@@ -409,3 +409,5 @@
 - [Do Not Stop Wiki: questions people ask (12-09 no. 4)](dns-d1209/)
 
 - [Tiny Fishing: a quick way to use it (12-09 no. 7)](tfg-d1209/)
+
+- [CaptionPull: a quick way to use it (12-09 no. 6)](cpl-d1209/)
