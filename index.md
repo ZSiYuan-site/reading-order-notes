@@ -429,3 +429,5 @@
 - [Tiny Fishing: a short checklist (12-10 no. 7)](tfg-d1210/)
 
 - [CaptionPull: a short checklist (12-10 no. 6)](cpl-d1210/)
+
+- [Daily Reward Links: which page to open first (12-10 no. 7)](rwd-d1210/)
