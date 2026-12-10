@@ -437,3 +437,5 @@
 - [GTA 6 Cars: questions people ask (12-10 no. 6)](g6c-d1210/)
 
 - [Free Tarot Yes or No: which page to open first (12-10 no. 6)](tyn-d1210/)
+
+- [Altimeter settings and pressure altitude: the numbers behind the chart](p107-d1210/)
