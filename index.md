@@ -433,3 +433,5 @@
 - [Daily Reward Links: which page to open first (12-10 no. 7)](rwd-d1210/)
 
 - [Shibuya Wiki: a quick way to use it (12-10 no. 4)](shibu-d1210/)
+
+- [GTA 6 Cars: questions people ask (12-10 no. 6)](g6c-d1210/)
