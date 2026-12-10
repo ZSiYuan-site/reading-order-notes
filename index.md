@@ -421,3 +421,5 @@
 - [GTA 6 Cars: a short checklist (12-09 no. 6)](g6c-d1209/)
 
 - [Free Tarot Yes or No: how to find what you need (12-09 no. 6)](tyn-d1209/)
+
+- [New Game Scout: which page to open first (12-10 no. 7)](ngsc-d1210/)
