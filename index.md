@@ -449,3 +449,5 @@
 - [CaptionPull: questions people ask (12-11 no. 6)](cpl-d1211/)
 
 - [Temperature, dew point and temperature inversions: what the numbers hint at](p107-d1211/)
+
+- [Daily Reward Links: a quick way to use it (12-11 no. 7)](rwd-d1211/)
