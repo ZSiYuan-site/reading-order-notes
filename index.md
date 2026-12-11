@@ -441,3 +441,5 @@
 - [Altimeter settings and pressure altitude: the numbers behind the chart](p107-d1210/)
 
 - [New Game Scout: a quick way to use it (12-11 no. 7)](ngsc-d1211/)
+
+- [Do Not Stop Wiki: how to find what you need (12-11 no. 4)](dns-d1211/)
