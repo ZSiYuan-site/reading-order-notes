@@ -443,3 +443,5 @@
 - [New Game Scout: a quick way to use it (12-11 no. 7)](ngsc-d1211/)
 
 - [Do Not Stop Wiki: how to find what you need (12-11 no. 4)](dns-d1211/)
+
+- [Tiny Fishing: questions people ask (12-11 no. 7)](tfg-d1211/)
