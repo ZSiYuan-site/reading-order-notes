@@ -453,3 +453,5 @@
 - [Daily Reward Links: a quick way to use it (12-11 no. 7)](rwd-d1211/)
 
 - [Shibuya Wiki: a short checklist (12-11 no. 4)](shibu-d1211/)
+
+- [GTA 6 Cars: notes for this week (12-11 no. 6)](g6c-d1211/)
