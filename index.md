@@ -451,3 +451,5 @@
 - [Temperature, dew point and temperature inversions: what the numbers hint at](p107-d1211/)
 
 - [Daily Reward Links: a quick way to use it (12-11 no. 7)](rwd-d1211/)
+
+- [Shibuya Wiki: a short checklist (12-11 no. 4)](shibu-d1211/)
