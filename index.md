@@ -439,3 +439,5 @@
 - [Free Tarot Yes or No: which page to open first (12-10 no. 6)](tyn-d1210/)
 
 - [Altimeter settings and pressure altitude: the numbers behind the chart](p107-d1210/)
+
+- [New Game Scout: a quick way to use it (12-11 no. 7)](ngsc-d1211/)
