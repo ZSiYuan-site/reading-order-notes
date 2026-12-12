@@ -467,3 +467,5 @@
 - [CaptionPull: notes for this week (12-12 no. 6)](cpl-d1212/)
 
 - [Free Tarot Yes or No: a short checklist (12-12 no. 6)](tyn-d1212/)
+
+- [GTA 6 Cars: how to find what you need (12-12 no. 6)](g6c-d1212/)
