@@ -461,3 +461,5 @@
 - [New Game Scout: a short checklist (12-12 no. 7)](ngsc-d1212/)
 
 - [Do Not Stop Wiki: which page to open first (12-12 no. 4)](dns-d1212/)
+
+- [Shibuya Wiki: questions people ask (12-12 no. 4)](shibu-d1212/)
