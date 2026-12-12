@@ -471,3 +471,5 @@
 - [GTA 6 Cars: how to find what you need (12-12 no. 6)](g6c-d1212/)
 
 - [Daily Reward Links: a short checklist (12-12 no. 7)](rwd-d1212/)
+
+- [Tiny Fishing: notes for this week (12-12 no. 7)](tfg-d1212/)
