@@ -465,3 +465,5 @@
 - [Shibuya Wiki: questions people ask (12-12 no. 4)](shibu-d1212/)
 
 - [CaptionPull: notes for this week (12-12 no. 6)](cpl-d1212/)
+
+- [Free Tarot Yes or No: a short checklist (12-12 no. 6)](tyn-d1212/)
