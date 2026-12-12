@@ -463,3 +463,5 @@
 - [Do Not Stop Wiki: which page to open first (12-12 no. 4)](dns-d1212/)
 
 - [Shibuya Wiki: questions people ask (12-12 no. 4)](shibu-d1212/)
+
+- [CaptionPull: notes for this week (12-12 no. 6)](cpl-d1212/)
