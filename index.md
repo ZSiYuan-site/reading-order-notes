@@ -457,3 +457,5 @@
 - [GTA 6 Cars: notes for this week (12-11 no. 6)](g6c-d1211/)
 
 - [Free Tarot Yes or No: a quick way to use it (12-11 no. 6)](tyn-d1211/)
+
+- [New Game Scout: a short checklist (12-12 no. 7)](ngsc-d1212/)
