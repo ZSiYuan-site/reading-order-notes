@@ -459,3 +459,5 @@
 - [Free Tarot Yes or No: a quick way to use it (12-11 no. 6)](tyn-d1211/)
 
 - [New Game Scout: a short checklist (12-12 no. 7)](ngsc-d1212/)
+
+- [Do Not Stop Wiki: which page to open first (12-12 no. 4)](dns-d1212/)
