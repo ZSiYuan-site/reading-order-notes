@@ -475,3 +475,5 @@
 - [Tiny Fishing: notes for this week (12-12 no. 7)](tfg-d1212/)
 
 - [Wake turbulence: why drones should stay away from the paths of larger aircraft](p107-d1212/)
+
+- [New Game Scout: questions people ask (12-13 no. 7)](ngsc-d1213/)
