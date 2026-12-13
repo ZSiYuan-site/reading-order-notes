@@ -481,3 +481,5 @@
 - [Do Not Stop Wiki: a quick way to use it (12-13 no. 4)](dns-d1213/)
 
 - [Tiny Fishing: how to find what you need (12-13 no. 7)](tfg-d1213/)
+
+- [CaptionPull: how to find what you need (12-13 no. 6)](cpl-d1213/)
