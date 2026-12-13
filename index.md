@@ -483,3 +483,5 @@
 - [Tiny Fishing: how to find what you need (12-13 no. 7)](tfg-d1213/)
 
 - [CaptionPull: how to find what you need (12-13 no. 6)](cpl-d1213/)
+
+- [How Part 107 exam questions are worded, and how to pick the best answer](p107-d1213/)
