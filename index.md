@@ -507,3 +507,5 @@
 - [Daily Reward Links: notes for this week (12-14 no. 7)](rwd-d1214/)
 
 - [Shibuya Wiki: how to find what you need (12-14 no. 4)](shibu-d1214/)
+
+- [Tiny Fishing: which page to open first (12-14 no. 7)](tfg-d1214/)
