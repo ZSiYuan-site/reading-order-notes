@@ -503,3 +503,5 @@
 - [Free Tarot Yes or No: notes for this week (12-14 no. 6)](tyn-d1214/)
 
 - [GTA 6 Cars: a quick way to use it (12-14 no. 6)](g6c-d1214/)
+
+- [Daily Reward Links: notes for this week (12-14 no. 7)](rwd-d1214/)
