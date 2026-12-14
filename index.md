@@ -493,3 +493,5 @@
 - [GTA 6 Cars: which page to open first (12-13 no. 6)](g6c-d1213/)
 
 - [Free Tarot Yes or No: questions people ask (12-13 no. 6)](tyn-d1213/)
+
+- [New Game Scout: notes for this week (12-14 no. 7)](ngsc-d1214/)
