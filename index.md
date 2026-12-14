@@ -497,3 +497,5 @@
 - [New Game Scout: notes for this week (12-14 no. 7)](ngsc-d1214/)
 
 - [Do Not Stop Wiki: a short checklist (12-14 no. 4)](dns-d1214/)
+
+- [CaptionPull: which page to open first (12-14 no. 6)](cpl-d1214/)
