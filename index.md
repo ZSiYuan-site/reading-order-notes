@@ -509,3 +509,5 @@
 - [Shibuya Wiki: how to find what you need (12-14 no. 4)](shibu-d1214/)
 
 - [Tiny Fishing: which page to open first (12-14 no. 7)](tfg-d1214/)
+
+- [Wind over ridges and hills: mountain turbulence for small drones](p107-d1214/)
