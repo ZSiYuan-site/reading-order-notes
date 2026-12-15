@@ -521,3 +521,5 @@
 - [Tiny Fishing: a quick way to use it (12-15 no. 7)](tfg-d1215/)
 
 - [CaptionPull: a quick way to use it (12-15 no. 6)](cpl-d1215/)
+
+- [GTA 6 Cars: a short checklist (12-15 no. 6)](g6c-d1215/)
