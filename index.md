@@ -525,3 +525,5 @@
 - [GTA 6 Cars: a short checklist (12-15 no. 6)](g6c-d1215/)
 
 - [Free Tarot Yes or No: how to find what you need (12-15 no. 6)](tyn-d1215/)
+
+- [Latitude and longitude on a sectional chart: finding a location by numbers](p107-d1215/)
