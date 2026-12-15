@@ -511,3 +511,5 @@
 - [Tiny Fishing: which page to open first (12-14 no. 7)](tfg-d1214/)
 
 - [Wind over ridges and hills: mountain turbulence for small drones](p107-d1214/)
+
+- [New Game Scout: how to find what you need (12-15 no. 7)](ngsc-d1215/)
