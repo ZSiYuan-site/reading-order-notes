@@ -527,3 +527,5 @@
 - [Free Tarot Yes or No: how to find what you need (12-15 no. 6)](tyn-d1215/)
 
 - [Latitude and longitude on a sectional chart: finding a location by numbers](p107-d1215/)
+
+- [Daily Reward Links: how to find what you need (12-15 no. 7)](rwd-d1215/)
