@@ -517,3 +517,5 @@
 - [Do Not Stop Wiki: questions people ask (12-15 no. 4)](dns-d1215/)
 
 - [Shibuya Wiki: which page to open first (12-15 no. 4)](shibu-d1215/)
+
+- [Tiny Fishing: a quick way to use it (12-15 no. 7)](tfg-d1215/)
