@@ -543,3 +543,5 @@
 - [Shibuya Wiki: a quick way to use it (12-16 no. 4)](shibu-d1216/)
 
 - [GTA 6 Cars: questions people ask (12-16 no. 6)](g6c-d1216/)
+
+- [Free Tarot Yes or No: which page to open first (12-16 no. 6)](tyn-d1216/)
