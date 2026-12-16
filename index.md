@@ -545,3 +545,5 @@
 - [GTA 6 Cars: questions people ask (12-16 no. 6)](g6c-d1216/)
 
 - [Free Tarot Yes or No: which page to open first (12-16 no. 6)](tyn-d1216/)
+
+- [Hot weather flying: heat, batteries and density altitude on a summer day](p107-d1216/)
