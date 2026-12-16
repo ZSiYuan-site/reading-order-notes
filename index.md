@@ -539,3 +539,5 @@
 - [CaptionPull: a short checklist (12-16 no. 6)](cpl-d1216/)
 
 - [Daily Reward Links: which page to open first (12-16 no. 7)](rwd-d1216/)
+
+- [Shibuya Wiki: a quick way to use it (12-16 no. 4)](shibu-d1216/)
