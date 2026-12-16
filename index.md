@@ -531,3 +531,5 @@
 - [Daily Reward Links: how to find what you need (12-15 no. 7)](rwd-d1215/)
 
 - [New Game Scout: which page to open first (12-16 no. 7)](ngsc-d1216/)
+
+- [Do Not Stop Wiki: notes for this week (12-16 no. 4)](dns-d1216/)
