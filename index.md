@@ -559,3 +559,5 @@
 - [Failing the Part 107 test: the passing score and the retake wait](p107-d1217/)
 
 - [Daily Reward Links: a quick way to use it (12-17 no. 7)](rwd-d1217/)
+
+- [Shibuya Wiki: a short checklist (12-17 no. 4)](shibu-d1217/)
