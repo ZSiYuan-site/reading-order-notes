@@ -549,3 +549,5 @@
 - [Hot weather flying: heat, batteries and density altitude on a summer day](p107-d1216/)
 
 - [New Game Scout: a quick way to use it (12-17 no. 7)](ngsc-d1217/)
+
+- [CaptionPull: questions people ask (12-17 no. 6)](cpl-d1217/)
