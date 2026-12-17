@@ -563,3 +563,5 @@
 - [Shibuya Wiki: a short checklist (12-17 no. 4)](shibu-d1217/)
 
 - [GTA 6 Cars: notes for this week (12-17 no. 6)](g6c-d1217/)
+
+- [Free Tarot Yes or No: a quick way to use it (12-17 no. 6)](tyn-d1217/)
