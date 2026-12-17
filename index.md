@@ -551,3 +551,5 @@
 - [New Game Scout: a quick way to use it (12-17 no. 7)](ngsc-d1217/)
 
 - [CaptionPull: questions people ask (12-17 no. 6)](cpl-d1217/)
+
+- [Do Not Stop Wiki: how to find what you need (12-17 no. 4)](dns-d1217/)
