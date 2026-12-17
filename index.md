@@ -557,3 +557,5 @@
 - [Tiny Fishing: questions people ask (12-17 no. 7)](tfg-d1217/)
 
 - [Failing the Part 107 test: the passing score and the retake wait](p107-d1217/)
+
+- [Daily Reward Links: a quick way to use it (12-17 no. 7)](rwd-d1217/)
