@@ -577,3 +577,5 @@
 - [Fog, mist and the three mile visibility rule](p107-d1218/)
 
 - [Daily Reward Links: a short checklist (12-18 no. 7)](rwd-d1218/)
+
+- [Shibuya Wiki: questions people ask (12-18 no. 4)](shibu-d1218/)
