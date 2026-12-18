@@ -573,3 +573,5 @@
 - [Tiny Fishing: notes for this week (12-18 no. 7)](tfg-d1218/)
 
 - [CaptionPull: notes for this week (12-18 no. 6)](cpl-d1218/)
+
+- [Fog, mist and the three mile visibility rule](p107-d1218/)
