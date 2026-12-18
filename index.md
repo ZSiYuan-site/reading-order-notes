@@ -581,3 +581,5 @@
 - [Shibuya Wiki: questions people ask (12-18 no. 4)](shibu-d1218/)
 
 - [GTA 6 Cars: how to find what you need (12-18 no. 6)](g6c-d1218/)
+
+- [Free Tarot Yes or No: a short checklist (12-18 no. 6)](tyn-d1218/)
