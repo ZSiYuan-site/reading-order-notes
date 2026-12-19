@@ -591,3 +591,5 @@
 - [Tiny Fishing: how to find what you need (12-19 no. 7)](tfg-d1219/)
 
 - [CaptionPull: which page to open first (12-19 no. 7)](cpl-d1219/)
+
+- [Daily Reward Links: questions people ask (12-19 no. 7)](rwd-d1219/)
