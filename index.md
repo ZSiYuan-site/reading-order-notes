@@ -607,3 +607,5 @@
 - [Do Not Stop Wiki: notes for this week (12-20 no. 6)](dns-d1220/)
 
 - [Tiny Fishing: which page to open first (12-20 no. 7)](tfg-d1220/)
+
+- [CaptionPull: a quick way to use it (12-20 no. 7)](cpl-d1220/)
