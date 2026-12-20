@@ -609,3 +609,5 @@
 - [Tiny Fishing: which page to open first (12-20 no. 7)](tfg-d1220/)
 
 - [CaptionPull: a quick way to use it (12-20 no. 7)](cpl-d1220/)
+
+- [Daily Reward Links: notes for this week (12-20 no. 7)](rwd-d1220/)
