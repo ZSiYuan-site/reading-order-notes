@@ -601,3 +601,5 @@
 - [Free Tarot Yes or No: questions people ask (12-19 no. 6)](tyn-d1219/)
 
 - [Sectional chart scale: how one inch on the chart becomes real distance](p107-d1219/)
+
+- [New Game Scout: notes for this week (12-20 no. 7)](ngsc-d1220/)
