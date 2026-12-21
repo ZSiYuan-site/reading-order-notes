@@ -627,3 +627,5 @@
 - [CaptionPull: a short checklist (12-21 no. 7)](cpl-d1221/)
 
 - [Daily Reward Links: how to find what you need (12-21 no. 7)](rwd-d1221/)
+
+- [Shibuya Wiki: a short checklist (12-21 no. 6)](shibu-d1221/)
