@@ -623,3 +623,5 @@
 - [Do Not Stop Wiki: how to find what you need (12-21 no. 6)](dns-d1221/)
 
 - [Tiny Fishing: a quick way to use it (12-21 no. 7)](tfg-d1221/)
+
+- [CaptionPull: a short checklist (12-21 no. 7)](cpl-d1221/)
