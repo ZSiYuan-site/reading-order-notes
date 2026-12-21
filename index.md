@@ -619,3 +619,5 @@
 - [Free Tarot Yes or No: notes for this week (12-20 no. 6)](tyn-d1220/)
 
 - [New Game Scout: how to find what you need (12-21 no. 7)](ngsc-d1221/)
+
+- [Do Not Stop Wiki: how to find what you need (12-21 no. 6)](dns-d1221/)
