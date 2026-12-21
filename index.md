@@ -635,3 +635,5 @@
 - [Free Tarot Yes or No: how to find what you need (12-21 no. 6)](tyn-d1221/)
 
 - [Carrying an external load: what Part 107 allows](p107-d1221/)
+
+- [Board vision drills that complement game review](cha-d1221/)
