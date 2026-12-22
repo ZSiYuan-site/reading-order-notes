@@ -655,3 +655,5 @@
 - [Free Tarot Yes or No: which page to open first (12-22 no. 6)](tyn-d1222/)
 
 - [A two-week study plan for the Part 107 knowledge test](p107-d1222/)
+
+- [Why your blunders cluster after move 20](cha-d1222/)
