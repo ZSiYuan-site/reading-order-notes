@@ -637,3 +637,5 @@
 - [Carrying an external load: what Part 107 allows](p107-d1221/)
 
 - [Board vision drills that complement game review](cha-d1221/)
+
+- [New Game Scout: which page to open first (12-22 no. 7)](ngsc-d1222/)
