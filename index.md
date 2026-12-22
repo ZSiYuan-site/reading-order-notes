@@ -639,3 +639,5 @@
 - [Board vision drills that complement game review](cha-d1221/)
 
 - [New Game Scout: which page to open first (12-22 no. 7)](ngsc-d1222/)
+
+- [Do Not Stop Wiki: which page to open first (12-22 no. 6)](dns-d1222/)
