@@ -647,3 +647,5 @@
 - [CaptionPull: questions people ask (12-22 no. 7)](cpl-d1222/)
 
 - [Daily Reward Links: which page to open first (12-22 no. 7)](rwd-d1222/)
+
+- [Shibuya Wiki: questions people ask (12-22 no. 6)](shibu-d1222/)
