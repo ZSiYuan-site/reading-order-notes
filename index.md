@@ -653,3 +653,5 @@
 - [GTA 6 Cars: notes for this week (12-22 no. 7)](g6c-d1222/)
 
 - [Free Tarot Yes or No: which page to open first (12-22 no. 6)](tyn-d1222/)
+
+- [A two-week study plan for the Part 107 knowledge test](p107-d1222/)
