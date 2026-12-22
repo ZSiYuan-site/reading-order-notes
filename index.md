@@ -643,3 +643,5 @@
 - [Do Not Stop Wiki: which page to open first (12-22 no. 6)](dns-d1222/)
 
 - [Tiny Fishing: a short checklist (12-22 no. 7)](tfg-d1222/)
+
+- [CaptionPull: questions people ask (12-22 no. 7)](cpl-d1222/)
